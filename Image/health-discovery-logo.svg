@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Health Discovery</title>
+  <circle cx="36" cy="36" r="25" fill="#1D7994" stroke="#74E5E9" stroke-width="3"/>
+  <path d="M36 23v26M23 36h26" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M54 54l15 15" fill="none" stroke="#74E5E9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M61 9l2.5 6.5L70 18l-6.5 2.5L61 27l-2.5-6.5L52 18l6.5-2.5z" fill="#FFFFFF"/>
+  <text x="84" y="49" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">
+    Health<tspan fill="#74E5E9"> Discovery</tspan>
+  </text>
+</svg>
