@@ -57,7 +57,9 @@
 }
 
 .login-form {
+    width: 100%;
     max-width: 440px;
+    box-sizing: border-box;
     margin: 40px auto;
     padding: 24px;
     background: #f3f8f9;
@@ -80,6 +82,12 @@
     padding: 10px;
     border: 1px solid #b7cdd2;
     border-radius: 4px;
+    font: inherit;
+}
+
+.login-form .form-input:focus {
+    border-color: #287b82;
+    outline: 2px solid #287b82;
 }
 
 .login-form .submit-button {
@@ -95,7 +103,46 @@
     background: #287b82;
 }
 
+footer {
+    margin-top: 40px;
+    padding: 24px 16px;
+    background: #164e63;
+    border-top: 4px solid #287b82;
+    color: #ffffff;
+    font: 14px/1.6 Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 10px 24px;
+    margin-bottom: 16px;
+}
+
+.footer-nav a {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus {
+    color: #b8e3dc;
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
 @media (max-width: 600px) {
+    .footer-nav {
+        flex-wrap: wrap;
+        gap: 10px 16px;
+    }
+
     .main-nav {
         flex-wrap: wrap;
         justify-content: center;
